@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>SmartSpend 隱私權政策 | Privacy Policy</title>
+<style>
+:root{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.75;color-scheme:light dark}
+body{max-width:900px;margin:auto;padding:32px 20px 56px}
+h1,h2,h3{line-height:1.35}h1{margin-bottom:.25rem}.meta,footer{opacity:.8}
+nav{margin:1.5rem 0 2rem;padding:.8rem 1rem;border:1px solid currentColor;border-radius:10px}
+nav a{margin-right:1rem}section{margin-top:2rem}h3{margin-top:1.6rem}a{overflow-wrap:anywhere}footer{margin-top:3rem;font-size:.95rem}
+</style>
+</head>
+<body><main>
+<h1>SmartSpend 隱私權政策</h1>
+<p class="meta">Privacy Policy · 更新日期 / Last updated: <time datetime="2026-12-13">2026-12-13</time></p>
+<nav aria-label="Language / 語言"><a href="#zh-tw">繁體中文</a><a href="#english" lang="en">English</a></nav>
+<section id="zh-tw" lang="zh-Hant-TW">
+<h2>繁體中文（台灣）</h2>
+<h3>1. 適用範圍</h3>
+<p>本政策適用於 SmartSpend Android 應用程式（com.cstar.smartspend）目前的 Google Play 內部測試版本。SmartSpend 提供商家優惠瀏覽、商品收藏及選用的新優惠通知功能。瀏覽優惠不需要註冊帳號或提供姓名、電話、電子郵件。通知功能使用不需登入的安裝識別機制；目前內測使用測試服務環境。</p>
+<h3>2. 裝置上的資料</h3>
+<p>App 在本機保存優惠目錄、圖片快取、收藏商品、通知紀錄、語言、顯示及其他使用偏好。未啟用新優惠通知時，收藏保存在裝置上。App 的內測版本停用 Android App 資料備份設定。</p>
+<h3>3. 選用通知及雲端資料</h3>
+<p>當你主動開啟新優惠通知、授予 Android 通知權限並取得可用的 Firebase Cloud Messaging（FCM）註冊憑證後，SmartSpend 才建立自己的安裝紀錄。為同步商品訂閱、傳送相關新優惠通知及防止未授權操作，服務可能保存：</p>
+<ul><li>隨機安裝識別碼、認證憑證雜湊、建立時間及同步狀態。</li><li>通知開關及已確認的收藏商品識別碼與適用區域（例如 TW）。區域是優惠目錄的區域，不是 GPS 定位。</li><li>加密的 FCM token、token 雜湊及更新時間。</li></ul>
+<p>Firebase 自身也可能處理獨立的安裝識別碼及提供訊息服務所需的裝置和網路資訊。SmartSpend 的安裝識別碼與 Firebase 安裝識別碼不同。</p>
+<h3>4. 網路與第三方服務</h3>
+<p>SmartSpend 使用 Cloudflare Pages、Workers 和 D1 提供優惠清單、訂閱及通知後端，並使用 Google Firebase Cloud Messaging 傳送通知。服務商可能處理 IP 位址、請求時間、網路及服務運作資訊，以提供服務、安全防護及故障排查。註冊請求可能使用 IP 位址進行流量限制。</p>
+<p>商品圖片可能直接向圖片來源主機下載。你點擊商家或優惠來源連結時，外部網站或瀏覽器將依其政策處理請求。相關服務政策：</p>
+<ul><li><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 隱私權政策</a></li><li><a href="https://firebase.google.com/support/privacy">Firebase 隱私與安全</a></li><li><a href="https://policies.google.com/privacy">Google 隱私權政策</a></li><li><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隱私權聲明</a>（本政策網站的託管服務）</li></ul>
+<p>資料用於優惠功能、通知、安全與服務維護，不用於出售個人資料或廣告個人化。服務提供者及依法有權要求的機關可能在必要範圍內接收相關資訊。雲端服務可能在台灣以外地區處理資料。</p>
+<h3>5. 廣告、分析與權限</h3>
+<p>目前內測版本不整合 AdMob，不啟用 Firebase Analytics，也不提供 App 內付款。App 不要求 GPS 定位或聯絡人資料。通知權限可由使用者自行決定；拒絕通知仍可瀏覽優惠及使用本機收藏。本版本不以廣告識別碼進行追蹤。</p>
+<h3>6. 資料安全</h3>
+<p>App 與 SmartSpend 後端使用 HTTPS。安裝認證資訊及 FCM token 的本機敏感快取受到 Android 加密儲存機制保護；後端保存認證雜湊並加密保存 FCM token。任何網路與儲存系統均無法保證絕對安全。</p>
+<h3>7. 保存、關閉通知與刪除</h3>
+<p>本機資料保留至使用者移除相關項目、清除 App 資料或解除安裝。關閉新優惠通知後，App 停止通知同步；伺服器成功收到撤銷請求時會停用通知並刪除其 FCM token 紀錄。離線或請求失敗時可能需要重新連線重試。Firebase 端 token 及本機 token 快取可能仍保留。</p>
+<p>關閉通知或解除安裝不會自動刪除雲端安裝紀錄與商品訂閱。目前沒有固定的自動清除期限，也沒有供使用者操作的完整雲端安裝刪除入口。雲端資料可能保留至經核實的刪除處理完成；服務商日誌及備份依其設定、政策及適用法律保存。</p>
+<p>如需查詢、更正或請求刪除 SmartSpend 雲端資料，請透過下方電子郵件聯絡開發者，並說明需求。我們會確認可辨識的資料範圍及安全的驗證方式；匿名安裝紀錄可能無法僅憑電子郵件辨識。請勿傳送密碼、認證憑證或 FCM token。Firebase 等第三方保存的資料可能需要依各服務商的程序處理。</p>
+<h3>8. 政策更新與聯絡方式</h3>
+<p>若功能、廣告、資料保存或其他資料處理方式改變，將更新本政策及日期。SmartSpend 隱私相關問題或資料刪除請求：<a href="mailto:cstar.app.support@gmail.com?subject=SmartSpend%20Privacy">cstar.app.support@gmail.com</a>。</p>
+</section>
+<section id="english" lang="en">
+<h2>English</h2>
+<h3>1. Scope</h3>
+<p>This policy applies to the current Google Play internal testing version of SmartSpend for Android (com.cstar.smartspend). The app provides merchant offers, product favorites and optional new-offer notifications. Browsing offers does not require an account, name, phone number or email address. Notifications use an anonymous installation mechanism. The internal testing version uses a test service environment.</p>
+<h3>2. Information on your device</h3>
+<p>The app stores offer catalogs, cached images, favorites, notification history, language, display and other preferences locally. Favorites stay on the device when new-offer notifications have not been enabled. Android app-data backup is disabled in this testing version.</p>
+<h3>3. Optional notifications and cloud data</h3>
+<p>SmartSpend creates its own installation record only after you turn on new-offer notifications, grant Android notification permission and obtain a usable Firebase Cloud Messaging (FCM) registration token. To synchronize product subscriptions, deliver relevant notifications and prevent unauthorized operations, the service may store:</p>
+<ul><li>A random installation ID, credential hash, creation time and synchronization state.</li><li>Notification preference, verified favorite product IDs and their catalog region (such as TW, not GPS location).</li><li>An encrypted FCM token, token hash and update time.</li></ul>
+<p>Firebase may also process its own installation IDs and device or network information needed to deliver messages. Firebase installation IDs are separate from SmartSpend installation IDs.</p>
+<h3>4. Network and third-party services</h3>
+<p>SmartSpend uses Cloudflare Pages, Workers and D1 for offer catalogs, subscriptions and notification services, and Google Firebase Cloud Messaging for message delivery. Providers may process IP addresses, request times, network information and operational data for service delivery, security and troubleshooting. Registration requests may use IP addresses for rate limiting.</p>
+<p>Product images may be downloaded directly from image hosts. When you open a merchant or offer source link, the external website or browser handles the request under its own policy.</p>
+<ul><li><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a></li><li><a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a></li><li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li><li><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> (hosting this policy website)</li></ul>
+<p>Data is used for offer features, notifications, security and service maintenance, not for selling personal information or personalized advertising. Service providers and authorities legally entitled to request data may receive information as necessary. Cloud providers may process data outside Taiwan.</p>
+<h3>5. Advertising, analytics and permissions</h3>
+<p>The current internal testing version does not integrate AdMob, enable Firebase Analytics or provide in-app payments. It does not request GPS location or contacts. Notifications are optional; you can browse offers and use local favorites without granting notification permission. This version does not use advertising identifiers for tracking.</p>
+<h3>6. Data security</h3>
+<p>The app communicates with the SmartSpend backend over HTTPS. Android encrypted storage protects sensitive local installation credentials and FCM token caches. The backend stores credential hashes and encrypted FCM tokens. No network or storage system can guarantee absolute security.</p>
+<h3>7. Retention, disabling notifications and deletion</h3>
+<p>Local information remains until you remove the relevant items, clear app data or uninstall the app. Turning off new-offer notifications stops notification synchronization. When the server successfully receives the revocation request, it disables notifications and deletes its FCM token record. Offline or failed requests may need to be retried after reconnecting. Firebase-side tokens and local token caches may remain.</p>
+<p>Turning off notifications or uninstalling does not automatically delete cloud installation records or product subscriptions. There is currently no fixed automatic deletion period or user-facing full cloud installation deletion control. Cloud data may remain until a verified deletion request is processed. Provider logs and backups follow provider settings, policies and applicable law.</p>
+<p>To request access, correction or deletion of SmartSpend cloud data, contact the developer using the email below and describe your request. We will assess which records can be identified and how to verify the request safely. An anonymous installation may not be identifiable from an email address alone. Do not send passwords, authentication credentials or FCM tokens. Data retained by Firebase or other third parties may require their own procedures.</p>
+<h3>8. Policy updates and contact</h3>
+<p>This policy and its date will be updated when relevant features, advertising, retention or data practices change. For SmartSpend privacy inquiries or deletion requests, contact <a href="mailto:cstar.app.support@gmail.com?subject=SmartSpend%20Privacy">cstar.app.support@gmail.com</a>.</p>
+</section>
+<footer>SmartSpend · Privacy Policy / 隱私權政策</footer>
+</main></body></html>
